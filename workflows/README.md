@@ -35,10 +35,7 @@ wc -w script.md
 **الأدوات:** ميكروفون + DeepFilterNet، أو Piper للمسودة.
 
 ```bash
-# مسودة سريعة قبل التسجيل — عشان تسمع الإيقاع
-edge-tts --voice ar-EG-SalmaNeural --text "$(cat script.md)" --write-media draft.mp3
-
-# نفس المسودة محليًا لو مفيش إنترنت
+# مسودة سريعة قبل التسجيل — عشان تسمع الإيقاع (محلي بالكامل)
 echo "$(cat script.md)" | piper -m ar_JO-kareem-medium.onnx -f draft.wav
 
 # بعد التسجيل: تنظيف
