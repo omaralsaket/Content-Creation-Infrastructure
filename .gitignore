@@ -1,0 +1,22 @@
+# بيئة العمل
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ملفات وسيطة كبيرة
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.onnx
+*.gguf
+models/
+out/
+tmp/
+
+# أسرار — ممنوعة هنا أصلًا
+.env
+*.key
+*.pem
+token.txt
